@@ -2075,6 +2075,161 @@ static FmAction *_action_matches(FmAction *action, FmFileInfo *location,
     return NULL;
 }
 
+/* Sort custom action entries by their .desktop filenames.
+ * Preserve separator positions and sort entries within each separator group. */
+static gint _fm_action_compare_ids(gconstpointer a, gconstpointer b,
+                                   gpointer user_data)
+{
+    GHashTable *order = user_data;
+    const char *a_id = g_app_info_get_id((GAppInfo *)a);
+    const char *b_id = g_app_info_get_id((GAppInfo *)b);
+    guint a_rank = 0, b_rank = 0;
+
+    if (order != NULL)
+    {
+        if (a_id != NULL)
+            a_rank = GPOINTER_TO_UINT(g_hash_table_lookup(order, a_id));
+        if (b_id != NULL)
+            b_rank = GPOINTER_TO_UINT(g_hash_table_lookup(order, b_id));
+    }
+    if (a_rank != 0 && b_rank != 0)
+        return (a_rank > b_rank) - (a_rank < b_rank);
+    if (a_rank != 0)
+        return -1;
+    if (b_rank != 0)
+        return 1;
+    return g_strcmp0(a_id, b_id);
+}
+
+static void _fm_action_sort_children_by_id(GList *children, GHashTable *order)
+{
+    GList *start, *end, *node, *sorted, *item;
+
+    if (order != NULL)
+    {
+        sorted = NULL;
+        for (node = children; node != NULL; node = node->next)
+            if (node->data != NULL)
+                sorted = g_list_prepend(sorted, node->data);
+        sorted = g_list_sort_with_data(sorted, _fm_action_compare_ids, order);
+        item = sorted;
+        for (node = children; node != NULL; node = node->next)
+            if (node->data != NULL)
+            {
+                node->data = item->data;
+                item = item->next;
+            }
+        g_list_free(sorted);
+        return;
+    }
+    for (start = children; start != NULL; start = end)
+    {
+        while (start != NULL && start->data == NULL)
+            start = start->next;
+        if (start == NULL)
+            break;
+
+        sorted = NULL;
+        for (end = start; end != NULL && end->data != NULL; end = end->next)
+            sorted = g_list_prepend(sorted, end->data);
+        sorted = g_list_sort_with_data(sorted, _fm_action_compare_ids, order);
+        item = sorted;
+        for (node = start; node != end; node = node->next, item = item->next)
+            node->data = item->data;
+        g_list_free(sorted);
+    }
+}
+
+/* Append an action ID to the user-defined priority order if not yet seen.
+ * Both "foo" and "foo.desktop" denote the same GAppInfo ID. */
+static void _fm_action_order_add_id(GHashTable *order, const gchar *raw_id,
+                                    guint *position)
+{
+    gchar *id = g_strdup(raw_id);
+    gchar *full_id;
+
+    g_strstrip(id);
+    if (*id == '\0' || *id == '#')
+    {
+        g_free(id);
+        return;
+    }
+    full_id = g_str_has_suffix(id, ".desktop") ?
+        id : g_strconcat(id, ".desktop", NULL);
+    if (full_id != id)
+        g_free(id);
+    if (g_hash_table_lookup_extended(order, full_id, NULL, NULL) || *position == G_MAXUINT - 1)
+    {
+        g_free(full_id);
+        return;
+    }
+    g_hash_table_insert(order, full_id, GUINT_TO_POINTER(++(*position)));
+}
+
+/* Optional top-level priority, using the DES-EMA/PCManFM-Qt filename:
+ * $XDG_DATA_HOME/file-manager/actions/level-zero.directory
+ * Accept [Desktop Entry] with ItemsList=a;b;c; (preferred), or one ID per
+ * line as a convenience. Unlisted actions fall back to filename sorting. */
+static GHashTable *_fm_action_read_main_menu_order(void)
+{
+    gchar *path, *content = NULL, **lines;
+    GHashTable *order;
+    guint position = 0, i;
+    gboolean keyfile_format = FALSE;
+
+    path = g_build_filename(g_get_user_data_dir(), "file-manager", "actions",
+                            "level-zero.directory", NULL);
+    if (!g_file_get_contents(path, &content, NULL, NULL))
+    {
+        g_free(path);
+        return NULL;
+    }
+    g_free(path);
+    lines = g_strsplit(content, "\n", -1);
+    order = g_hash_table_new_full(g_str_hash, g_str_equal, g_free, NULL);
+
+    /* A section header means this is a freedesktop-style key file. */
+    for (i = 0; lines[i] != NULL; i++)
+    {
+        const gchar *line = g_strstrip(lines[i]);
+        if (*line == '\0' || *line == '#')
+            continue;
+        keyfile_format = (*line == '[');
+        break;
+    }
+
+    if (keyfile_format)
+    {
+        GKeyFile *kf = g_key_file_new();
+        if (g_key_file_load_from_data(kf, content, -1, G_KEY_FILE_NONE, NULL) &&
+            g_key_file_has_key(kf, "Desktop Entry", "ItemsList", NULL))
+        {
+            gchar **ids = g_key_file_get_string_list(kf, "Desktop Entry",
+                                                      "ItemsList", NULL, NULL);
+            if (ids != NULL)
+            {
+                for (i = 0; ids[i] != NULL; i++)
+                    _fm_action_order_add_id(order, ids[i], &position);
+                g_strfreev(ids);
+            }
+        }
+        g_key_file_free(kf);
+    }
+    else
+    {
+        for (i = 0; lines[i] != NULL; i++)
+            _fm_action_order_add_id(order, lines[i], &position);
+    }
+    g_strfreev(lines);
+    g_free(content);
+    if (position == 0)
+    {
+        g_hash_table_unref(order);
+        return NULL;
+    }
+    return order;
+}
+
 /* moves elem to root->children after composing */
 static void _insert_menu(FmActionMenu *root, GList *elem, GList **menus,
                          GList **actions, GList **zero_level_menus)
@@ -2212,6 +2367,12 @@ static FmActionMenu *fm_action_get_for_content(FmActionCache *cache,
             action->menu = root;
         }
         root->children = g_list_concat(root->children, actions);
+    }
+    {
+        GHashTable *order = _fm_action_read_main_menu_order();
+        _fm_action_sort_children_by_id(root->children, order);
+        if (order != NULL)
+            g_hash_table_unref(order);
     }
     return root;
 }
