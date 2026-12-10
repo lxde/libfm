@@ -288,11 +288,6 @@ msgstr "Нет"
 
 #. this is a directory access bit - only owner can delete a file from it
 #: ../data/ui/file-prop.glade.h:33
-#, fuzzy
-#| msgctxt ""
-#| "It is a directory access bit - 'sticky' - where only owner can delete a "
-#| "file from it"
-#| msgid "Sticky"
 msgid "Sticky"
 msgstr "Бит привязки"
 
@@ -306,9 +301,6 @@ msgstr "Бит привязки и установить GID"
 
 #. this is a file access mode bit - executable files run with permissions of owner
 #: ../data/ui/file-prop.glade.h:37
-#, fuzzy
-#| msgctxt "this is a file access mode bit, also known as 'suid'"
-#| msgid "Set UID"
 msgid "Set UID"
 msgstr "Установить UID"
 
@@ -318,11 +310,6 @@ msgstr "Установить UID и GID"
 
 #. this is a file access mode - only owner can access the file, for others access is denied
 #: ../data/ui/file-prop.glade.h:40
-#, fuzzy
-#| msgctxt ""
-#| "this is a file access mode - only owner can access the file, for others "
-#| "access is denied"
-#| msgid "Only owner"
 msgid "Only owner"
 msgstr "Только владелец"
 
@@ -1782,10 +1769,8 @@ msgid "Blank MRW/W Disc"
 msgstr "пустой диск MRW/W"
 
 #: ../src/udisks/g-udisks-device.c:278
-#, fuzzy
-#| msgid "_Audio files"
 msgid "Audio CD"
-msgstr "_Звуковые файлы"
+msgstr "Аудио-CD"
 
 #: ../src/udisks/g-udisks-device.c:299
 msgid "Blank Optical Disc"
