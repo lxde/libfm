@@ -190,7 +190,7 @@ msgstr "<b>Filtyp:</b>"
 
 #: ../data/ui/file-prop.glade.h:7
 msgid "<b>Open _with:</b>"
-msgstr "<b>_Öppna med:</b>"
+msgstr "<b>Ö_ppna med:</b>"
 
 #: ../data/ui/file-prop.glade.h:8
 msgid "Select the application used to open files of this type "
@@ -226,7 +226,7 @@ msgstr "_Allmänt"
 
 #: ../data/ui/file-prop.glade.h:16
 msgid "<b>O_wner:</b>"
-msgstr "<b>_Ägare:</b>"
+msgstr "<b>Ä_gare:</b>"
 
 #: ../data/ui/file-prop.glade.h:17
 msgid "<b>G_roup:</b>"
@@ -472,7 +472,7 @@ msgstr "(Ingen)"
 
 #: ../data/ui/filesearch.glade.h:34
 msgid "_Earlier than:"
-msgstr "_Äldre än:"
+msgstr "Ä_ldre än:"
 
 #: ../data/ui/filesearch.glade.h:35
 msgid "L_ater than:"
@@ -787,15 +787,15 @@ msgstr "XDirectSave misslyckades."
 
 #: ../src/gtk/fm-file-menu.c:151
 msgid "_Open"
-msgstr "_Öppna"
+msgstr "Ö_ppna"
 
 #: ../src/gtk/fm-file-menu.c:152
 msgid "Open _With..."
-msgstr "_Öppna med..."
+msgstr "Ö_ppna med…"
 
 #: ../src/gtk/fm-file-menu.c:153
 msgid "Open _With"
-msgstr "_Öppna med"
+msgstr "Ö_ppna med"
 
 #: ../src/gtk/fm-file-menu.c:158
 msgid "Copy Pa_th(s)"
@@ -989,7 +989,7 @@ msgstr "Efter _namn"
 
 #: ../src/gtk/fm-folder-view.c:220
 msgid "By _Modification Time"
-msgstr "Efter _ändringstid"
+msgstr "Efter änd_ringsdatum"
 
 #: ../src/gtk/fm-folder-view.c:221
 msgid "By _Size"
@@ -1593,7 +1593,7 @@ msgstr "_Skrivbordselement"
 
 #: ../src/modules/gtk-menu-trash.c:74
 msgid "_Restore"
-msgstr "_Återställ"
+msgstr "Åter_ställ"
 
 #: ../src/modules/gtk-menu-trash.c:75
 msgid "Restore trashed files to original paths"
