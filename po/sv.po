@@ -732,7 +732,7 @@ msgstr "Dokumentet var tomt eller innehöll endast tomrum"
 
 #: ../src/extra/fm-xml-file.c:1259
 msgid "fm_xml_file_to_data: XML data error"
-msgstr "fm_xml_file_to_data: XML-data-fel"
+msgstr "fm_xml_file_to_data: fel i XML-data"
 
 #: ../src/gtk/fm-app-chooser-combo-box.c:217
 msgid "Customize"
@@ -1563,7 +1563,7 @@ msgstr "<b>B_eskrivning:</b>"
 
 #: ../src/modules/gtk-fileprop-x-desktop.c:332
 msgid "Generic name of the application"
-msgstr "Generellt namn på applikationen"
+msgstr "Programmets allmänna namn"
 
 #: ../src/modules/gtk-fileprop-x-desktop.c:340
 msgid "<b>_Working directory:</b>"
