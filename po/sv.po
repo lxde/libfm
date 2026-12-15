@@ -24,9 +24,7 @@ msgstr "Program"
 
 #: ../data/libfm-pref-apps.desktop.in.h:2
 msgid "Select applications called on click on Web link or e-mail address"
-msgstr ""
-"Välj program som ska startas när du klickar på en webblänk eller "
-"e-postadress"
+msgstr "Välj applikation att starta vid klick på webb- eller e-post-adress"
 
 #: ../data/lxshortcut.desktop.in.h:1
 msgid "Shortcut Editor"
@@ -34,7 +32,7 @@ msgstr "Genvägsredigerare"
 
 #: ../data/lxshortcut.desktop.in.h:2
 msgid "Create new or change existing desktop entry"
-msgstr "Skapa en ny eller ändra en befintlig skrivbordspost"
+msgstr "Skapa nytt eller uppdatera ett skrivbordselement"
 
 #: ../data/ui/app-chooser.glade.h:1
 msgid "Choose Application"
@@ -86,11 +84,11 @@ msgstr ""
 
 #: ../data/ui/app-chooser.glade.h:14
 msgid "<b>_Application name (optional, set it to keep association)</b>"
-msgstr "<b>_Programnamn (valfritt, ange för att spara kopplingen)</b>"
+msgstr "<b>_Applikationsnamn (valfritt, ange för att behålla koppling)</b>"
 
 #: ../data/ui/app-chooser.glade.h:15
 msgid "Execute custom command line to open files"
-msgstr "Kör en anpassad kommandorad för att öppna filer"
+msgstr "Exekvera anpassad kommandorad för att öppna filer"
 
 #: ../data/ui/app-chooser.glade.h:16
 msgid "C_ustom Command Line"
@@ -158,11 +156,11 @@ msgstr "<b>Välj ikon från:</b>"
 
 #: ../data/ui/exec-file.glade.h:1
 msgid "Execute File"
-msgstr "Kör fil"
+msgstr "Exekvera fil"
 
 #: ../data/ui/exec-file.glade.h:2
 msgid "Execute in _Terminal"
-msgstr "Kör i _terminal"
+msgstr "Exekvera i _Terminalemulator"
 
 #: ../data/ui/file-prop.glade.h:1
 msgid "File Properties"
@@ -182,7 +180,7 @@ msgstr "<b>Plats:</b>"
 
 #: ../data/ui/file-prop.glade.h:5
 msgid "<b>Target file:</b>"
-msgstr "<b>Målfil:</b>"
+msgstr "<b>Måfill:</b>"
 
 #: ../data/ui/file-prop.glade.h:6
 msgid "<b>File type:</b>"
@@ -190,7 +188,7 @@ msgstr "<b>Filtyp:</b>"
 
 #: ../data/ui/file-prop.glade.h:7
 msgid "<b>Open _with:</b>"
-msgstr "<b>Ö_ppna med:</b>"
+msgstr "<b>_Öppna med:</b>"
 
 #: ../data/ui/file-prop.glade.h:8
 msgid "Select the application used to open files of this type "
@@ -226,7 +224,7 @@ msgstr "_Allmänt"
 
 #: ../data/ui/file-prop.glade.h:16
 msgid "<b>O_wner:</b>"
-msgstr "<b>Ä_gare:</b>"
+msgstr "<b>_Ägare:</b>"
 
 #: ../data/ui/file-prop.glade.h:17
 msgid "<b>G_roup:</b>"
@@ -258,11 +256,11 @@ msgstr "Vem kan redigera innehållet i filen/katalogen"
 
 #: ../data/ui/file-prop.glade.h:24
 msgid "Who can execute the file or enter the directory"
-msgstr "Vem kan köra filen eller gå in i katalogen"
+msgstr "Vem kan exekvera filen eller ange katalogen som arbetskatalog"
 
 #: ../data/ui/file-prop.glade.h:25
 msgid "Special flags for file execution"
-msgstr "Specialflaggor för körning"
+msgstr "Specialflaggor för exkvering"
 
 #: ../data/ui/file-prop.glade.h:26
 msgid "Special flags for directory access"
@@ -291,25 +289,25 @@ msgstr "Ingen"
 #. this is a directory access bit - only owner can delete a file from it
 #: ../data/ui/file-prop.glade.h:33
 msgid "Sticky"
-msgstr "Sticky-bit"
+msgstr "Sticky"
 
 #: ../data/ui/file-prop.glade.h:34
 msgid "Set GID"
-msgstr "Sätt GID"
+msgstr "Ange GID"
 
 #: ../data/ui/file-prop.glade.h:35
 msgid "Sticky & set GID"
-msgstr "Sticky-bit och sätt GID"
+msgstr "Sticky och ange GID"
 
 #. this is a file access mode bit - executable files run with permissions of
 #. owner
 #: ../data/ui/file-prop.glade.h:37
 msgid "Set UID"
-msgstr "Sätt UID"
+msgstr "Ange UID"
 
 #: ../data/ui/file-prop.glade.h:38
 msgid "Set UID & GID"
-msgstr "Sätt UID och GID"
+msgstr "Ange UID och GID"
 
 #. this is a file access mode - only owner can access the file, for others
 #. access is denied
@@ -366,8 +364,8 @@ msgid ""
 "Pattern may be either POSIX shell pattern list (with ',' as separator) or "
 "POSIX regular expression."
 msgstr ""
-"Mönstret kan vara en lista med POSIX-skalmönster (avgränsade med ”,”) eller "
-"ett reguljärt POSIX-uttryck."
+"Mönster kan vara antingen en POSIX-skal-lista (med \",\" som avdelare) eller"
+" ett reguljärt uttryck (POSIX)."
 
 #: ../data/ui/filesearch.glade.h:10
 msgid "Case insensiti_ve"
@@ -472,7 +470,7 @@ msgstr "(Ingen)"
 
 #: ../data/ui/filesearch.glade.h:34
 msgid "_Earlier than:"
-msgstr "Ä_ldre än:"
+msgstr "_Äldre än:"
 
 #: ../data/ui/filesearch.glade.h:35
 msgid "L_ater than:"
@@ -488,19 +486,20 @@ msgstr "<b>Webbläsare</b>"
 
 #: ../data/ui/preferred-apps.glade.h:3
 msgid "The preferred Web Browser will be used to open hyperlinks."
-msgstr "Den valda webbläsaren används för att öppna hyperlänkar."
+msgstr ""
+"Den föreslagna webbläsaren kommer att användas för att öppna hyperlänkar."
 
 #: ../data/ui/preferred-apps.glade.h:4
 msgid "<b>Mail Client</b>"
-msgstr "<b>E-postklient</b>"
+msgstr "<b>E-post-klient</b>"
 
 #: ../data/ui/preferred-apps.glade.h:5
 msgid ""
 "The preferred Mail Client will be used to compose emails when you click on "
 "e-mail addresses."
 msgstr ""
-"Den valda e-postklienten används för att skriva meddelanden när du klickar "
-"på e-postadresser."
+"Den föreslagna e-post-klienten kommer att användas för att skicka ett "
+"meddelande när du klickar på en e-post-adress."
 
 #: ../data/ui/preferred-apps.glade.h:6
 msgid "<b>Terminal Emulator</b>"
@@ -557,17 +556,17 @@ msgstr "Operationen stöds inte"
 #: ../src/base/fm-file-launcher.c:88
 #, c-format
 msgid "Invalid desktop entry file: '%s'"
-msgstr "Ogiltig skrivbordsfil: ”%s”"
+msgstr "Felaktig fil för skrivbords-element: \"%s\""
 
 #: ../src/base/fm-file-launcher.c:255 ../src/base/fm-file-launcher.c:409
 #, c-format
 msgid "Could not determine content type of file '%s' to launch it"
-msgstr "Kunde inte avgöra innehållstypen för filen ”%s” för att öppna den"
+msgstr "\"%s\" kunde inte öppnas då innehållstypen inte känns igen."
 
 #: ../src/base/fm-file-launcher.c:294
 #, c-format
 msgid "No default application is set to launch URIs %s://"
-msgstr "Inget standardprogram har angetts för URI:er av typen %s://"
+msgstr "Ingen standardapplikation satt för att öppna URI-typ %s://"
 
 #: ../src/base/fm-file-launcher.c:362
 #, c-format
@@ -577,7 +576,7 @@ msgstr "Kan inte ange \"%s\" som arbetskatalog: %s"
 #: ../src/base/fm-file-launcher.c:456 ../src/base/fm-templates.c:1104
 #, c-format
 msgid "No default application is set for MIME type %s"
-msgstr "Inget standardprogram har angetts för MIME-typen %s"
+msgstr "Ingen standardapplikation satt för MIME-typ %s"
 
 #: ../src/base/fm-path.c:179 ../src/gtk/fm-places-model.c:848
 #: ../src/gtk/fm-places-model.c:1016
@@ -607,7 +606,7 @@ msgstr "Inställning för terminalemulator saknas i libfm"
 
 #: ../src/base/fm-thumbnailer.c:285
 msgid "Invalid description of thumbnailer application"
-msgstr "Ogiltig beskrivning av programmet som skapar miniatyrbilder"
+msgstr "Ogiltig beskrivning av applikation för att skapa tumnagelbilder"
 
 #: ../src/base/fm-utils.c:137
 msgid "kB"
@@ -643,7 +642,7 @@ msgstr "TiB"
 #: ../src/base/fm-utils.c:573
 #, c-format
 msgid "The URI subpath '%s' contains invalid escaped characters"
-msgstr "URI:ns undersökväg ”%s” innehåller ogiltigt kodade tecken"
+msgstr "Delmängden \"%s\" av URI:n innehåller ogiltigt kodade tecken"
 
 #: ../src/extra/fm-xml-file.c:206
 #, c-format
@@ -698,7 +697,7 @@ msgstr ""
 
 #: ../src/extra/fm-xml-file.c:595
 msgid "Space isn't allowed in the close tag"
-msgstr "Blanksteg är inte tillåtet i en avslutande tagg"
+msgstr "Blanksteg är inte tillåtet i avslutande tagg"
 
 #: ../src/extra/fm-xml-file.c:604
 #, c-format
@@ -746,7 +745,7 @@ msgstr "Körbara filer"
 #: ../src/gtk/fm-app-chooser-dlg.c:326
 #, c-format
 msgid "<b>Select an application to open \"%s\" files</b>"
-msgstr "<b>Välj ett program för att öppna ”%s”-filer</b>"
+msgstr "<b>Välj ett program för att öppna \"%s\"</b>"
 
 #: ../src/gtk/fm-app-menu-view.c:207
 msgid "Installed Applications"
@@ -787,15 +786,15 @@ msgstr "XDirectSave misslyckades."
 
 #: ../src/gtk/fm-file-menu.c:151
 msgid "_Open"
-msgstr "Ö_ppna"
+msgstr "_Öppna"
 
 #: ../src/gtk/fm-file-menu.c:152
 msgid "Open _With..."
-msgstr "Ö_ppna med…"
+msgstr "_Öppna med..."
 
 #: ../src/gtk/fm-file-menu.c:153
 msgid "Open _With"
-msgstr "Ö_ppna med"
+msgstr "_Öppna med"
 
 #: ../src/gtk/fm-file-menu.c:158
 msgid "Copy Pa_th(s)"
@@ -855,7 +854,7 @@ msgstr[1] "byte"
 #: ../src/gtk/fm-file-properties.c:511
 #, c-format
 msgid "scanning... %d"
-msgstr "Söker igenom… %d"
+msgstr "söker av... %d"
 
 #: ../src/gtk/fm-file-properties.c:589
 msgid "Please enter a valid user name or numeric id."
@@ -885,8 +884,8 @@ msgid ""
 "Files on this system are hidden if their name starts with a dot ('.'). Hit "
 "<Ctrl+H> to toggle displaying hidden files."
 msgstr ""
-"Filer vars namn börjar med en punkt (”.”) är dolda i det här systemet. Tryck"
-" på Ctrl+H för att växla visningen av dolda filer."
+"Filer på detta system är gömda när deras namn börjar med en punkt (\".\"). "
+"Använg <Ctrl+H> för att styra visningen av gömda filer."
 
 #: ../src/gtk/fm-file-properties.c:1027
 msgid "scanning..."
@@ -943,7 +942,7 @@ msgstr "Filändelse"
 
 #: ../src/gtk/fm-folder-view.c:178
 msgid "Create _New..."
-msgstr "Skapa _nytt…"
+msgstr "Skapa _ny..."
 
 #: ../src/gtk/fm-folder-view.c:179
 msgid "Folder"
@@ -981,7 +980,7 @@ msgstr "Låt _filer och kataloger blandas"
 
 #: ../src/gtk/fm-folder-view.c:208
 msgid "_Ignore Name Case"
-msgstr "_Ignorera skillnad mellan stora och små bokstäver"
+msgstr "_Ignorera variation med stor och liten bokstav för namn"
 
 #: ../src/gtk/fm-folder-view.c:219
 msgid "By _Name"
@@ -989,7 +988,7 @@ msgstr "Efter _namn"
 
 #: ../src/gtk/fm-folder-view.c:220
 msgid "By _Modification Time"
-msgstr "Efter änd_ringsdatum"
+msgstr "Efter _ändringstid"
 
 #: ../src/gtk/fm-folder-view.c:221
 msgid "By _Size"
@@ -1001,7 +1000,7 @@ msgstr "Efter fil_typ"
 
 #: ../src/gtk/fm-folder-view.c:845
 msgid "Enter a name for the newly created folder:"
-msgstr "Ange ett namn för den nyskapade mappen:"
+msgstr "Ange namn för katalogen som just skapades:"
 
 #: ../src/gtk/fm-folder-view.c:846
 msgid "Creating New Folder"
@@ -1013,7 +1012,7 @@ msgstr "Ange namn för tom fil:"
 
 #: ../src/gtk/fm-folder-view.c:860
 msgid "Creating ..."
-msgstr "Skapar…"
+msgstr "Skapar.."
 
 #: ../src/gtk/fm-folder-view.c:866
 msgid "New"
@@ -1022,7 +1021,7 @@ msgstr "Ny"
 #: ../src/gtk/fm-folder-view.c:876
 #, c-format
 msgid "Enter a name for the new %s:"
-msgstr "Ange ett namn för den nya %s:"
+msgstr "Ange namn för filen %s:"
 
 #: ../src/gtk/fm-folder-view.c:879
 #, c-format
@@ -1031,7 +1030,7 @@ msgstr "Skapar %s"
 
 #: ../src/gtk/fm-folder-view.c:883
 msgid "_Run default application on file after creation"
-msgstr "_Kör standardprogrammet när filen har skapats"
+msgstr "Kö_r standardapplikation efter att filen skapats"
 
 #: ../src/gtk/fm-gtk-file-launcher.c:144
 #, c-format
@@ -1071,7 +1070,7 @@ msgstr "Fråga"
 
 #: ../src/gtk/fm-gtk-utils.c:709
 msgid "Only system administrators have the permission to do this."
-msgstr "Endast systemadministratörer har behörighet att göra detta."
+msgstr "Endast en systemadministratör kan utföra detta."
 
 #: ../src/gtk/fm-gtk-utils.c:924
 #, c-format
@@ -1111,7 +1110,7 @@ msgstr "Är du säker på att du vill tömma papperskorgen?"
 
 #: ../src/gtk/fm-path-entry.c:675
 msgid "Pa_ste and Go"
-msgstr "Klistra in och _gå"
+msgstr "Klistra in och kör"
 
 #: ../src/gtk/fm-path-entry.c:734
 msgid "Folder location bar"
@@ -1132,7 +1131,7 @@ msgstr "Program"
 
 #: ../src/gtk/fm-places-model.c:831 ../src/gtk/fm-places-model.c:1009
 msgid "Filesystem Root"
-msgstr "Filsystemets rot"
+msgstr "Filsystemsrot"
 
 #: ../src/gtk/fm-places-view.c:132
 msgid "_Mount Volume"
@@ -1173,8 +1172,7 @@ msgstr "Töm _papperskorgen"
 
 #: ../src/gtk/fm-places-view.c:536 ../src/gtk/fm-side-pane.c:645
 msgid "Shows list of common places, devices, and bookmarks in sidebar"
-msgstr ""
-"Visar en lista med vanliga platser, enheter och bokmärken i sidopanelen"
+msgstr "Visar en lista med vanliga platser, enhet och bokmärken i sidovyn"
 
 #: ../src/gtk/fm-places-view.c:1127
 msgid "Rename Bookmark Item"
@@ -1196,7 +1194,7 @@ msgid ""
 "Modified: %s"
 msgstr ""
 "Typ: %s\n"
-"Storlek: %s\n"
+"Size: %s\n"
 "Ändrad: %s"
 
 #: ../src/gtk/fm-progress-dlg.c:220 ../src/gtk/fm-progress-dlg.c:245
@@ -1218,7 +1216,7 @@ msgstr "Avbruten"
 
 #: ../src/gtk/fm-progress-dlg.c:350
 msgid "<b>The file operation was completed with errors.</b>"
-msgstr "<b>Filåtgärden slutfördes med fel.</b>"
+msgstr "<b>Filoperationen avslutades med fel.</b>"
 
 #: ../src/gtk/fm-progress-dlg.c:352
 msgid "Finished"
@@ -1229,8 +1227,8 @@ msgid ""
 "Some files cannot be moved to trash can because the underlying file systems don't support this operation.\n"
 "Do you want to delete them instead?"
 msgstr ""
-"Vissa filer kan inte flyttas till papperskorgen eftersom filsystemen inte stöder åtgärden.\n"
-"Vill du ta bort dem i stället?"
+"Några filer kan inte flyttas till papperskorgen på grund av att filsystemet som används inte har stöd för operationen.\n"
+"Vill du radera dessa filer istället?"
 
 #: ../src/gtk/fm-progress-dlg.c:415 ../src/gtk/fm-progress-dlg.c:564
 msgid "_Pause"
@@ -1257,7 +1255,7 @@ msgstr "Kopierar"
 #. translators: it is part of "Trashing files:" or "Trashing xxx.txt"
 #: ../src/gtk/fm-progress-dlg.c:626
 msgid "Trashing"
-msgstr "Flyttar till papperskorgen"
+msgstr "Slänger"
 
 #. translators: it is part of "Deleting files:" or "Deleting xxx.txt"
 #: ../src/gtk/fm-progress-dlg.c:630
@@ -1300,13 +1298,13 @@ msgstr "%s filer"
 
 #: ../src/gtk/fm-progress-dlg.c:664
 msgid "<b>File operation is in progress...</b>"
-msgstr "<b>Filåtgärd pågår…</b>"
+msgstr "<b>Filoperation genomförs...</b>"
 
 #. note to translators: resulting string is such as "Deleting file"
 #: ../src/gtk/fm-progress-dlg.c:670
 #, c-format
 msgid "<b>%s file:</b>"
-msgstr "<b>%s fil:</b>"
+msgstr "<b>%s filer:</b>"
 
 #. note to translators: resulting string is such as "Deleting files"
 #: ../src/gtk/fm-progress-dlg.c:673
@@ -1362,7 +1360,7 @@ msgstr "Visa %s"
 
 #: ../src/gtk/fm-standard-view.c:879
 msgid "_Forget Width"
-msgstr "_Glöm bredden"
+msgstr "_Glöm bredd"
 
 #: ../src/gtk/fm-standard-view.c:1876
 msgid "_Icon View"
@@ -1374,7 +1372,7 @@ msgstr "_Kompakt vy"
 
 #: ../src/gtk/fm-standard-view.c:1878
 msgid "_Thumbnail View"
-msgstr "_Miniatyrvy"
+msgstr "_Miniatyrbildsvy"
 
 #: ../src/gtk/fm-standard-view.c:1879
 msgid "Detailed _List View"
@@ -1396,7 +1394,7 @@ msgstr "Kan inte komma åt målfil"
 
 #: ../src/job/fm-file-ops-job.c:650
 msgid "Cannot create a link on non-native filesystem"
-msgstr "Kan inte skapa en länk på ett filsystem som saknar stöd för detta"
+msgstr "Kan inte skapa länk på filsystem utanför systemet"
 
 #: ../src/job/fm-file-ops-job-delete.c:501
 #, c-format
@@ -1431,7 +1429,7 @@ msgstr "Kan inte kopiera filen \"%s\": stöds inte"
 #: ../src/job/fm-file-ops-job-change-attr.c:314
 #, c-format
 msgid "Setting display name can be done only for single file"
-msgstr "Visningsnamnet kan bara anges för en fil åt gången"
+msgstr "Anger visningsnamn och kan endast göras för en fil"
 
 #: ../src/job/fm-file-ops-job-change-attr.c:317
 #, c-format
@@ -1445,7 +1443,7 @@ msgstr "Fel i XML-fil \"%s\" (%d:%d): "
 
 #: ../src/modules/vfs-menu.c:309
 msgid "XML file doesn't contain Applications root"
-msgstr "XML-filen saknar rotelementet Applications"
+msgstr "XML-filen innehåller inte applikationernas rot"
 
 #: ../src/modules/vfs-menu.c:384 ../src/modules/vfs-menu.c:464
 #: ../src/modules/vfs-menu.c:568 ../src/modules/vfs-menu.c:682
@@ -1469,7 +1467,7 @@ msgstr "Ogiltig menykatalog"
 
 #: ../src/modules/vfs-menu.c:1430 ../src/modules/vfs-menu.c:1706
 msgid "Menu item name cannot be empty"
-msgstr "Namnet på menyposten får inte vara tomt"
+msgstr "Meny-elementet kan inte vara tomt"
 
 #: ../src/modules/vfs-menu.c:1480
 #, c-format
@@ -1483,11 +1481,11 @@ msgstr "Ogiltigt menyalternativ"
 #: ../src/modules/vfs-menu.c:1627 ../src/modules/vfs-menu.c:1768
 #, c-format
 msgid "The menu item '%s' doesn't have appropriate entry file"
-msgstr "Menyposten ”%s” saknar en motsvarande postfil"
+msgstr "Meny-elementet \"%s\" har ingen motsvarande elementfil"
 
 #: ../src/modules/vfs-menu.c:1790
 msgid "Change hidden status isn't supported for menu directory"
-msgstr "Dold status kan inte ändras för menykatalogen"
+msgstr "Byta status för dold eller visning stöds inte för meny-katalog"
 
 #: ../src/modules/vfs-menu.c:1948
 #, c-format
@@ -1502,22 +1500,22 @@ msgstr "Ogiltigt värde för attributet \"%s\""
 #: ../src/modules/vfs-menu.c:1995
 #, c-format
 msgid "The '%s' is a menu directory"
-msgstr "”%s” är en menykatalog"
+msgstr "\"%s\" är en meny-katalog"
 
 #: ../src/modules/vfs-menu.c:1998 ../src/modules/vfs-menu.c:2627
 #, c-format
 msgid "The '%s' isn't a menu item"
-msgstr "”%s” är inte en menypost"
+msgstr "\"%s\" är inte ett meny-element"
 
 #: ../src/modules/vfs-menu.c:2022
 #, c-format
 msgid "The '%s' entry file is broken"
-msgstr "Postfilen ”%s” är skadad"
+msgstr "\"%s\" är trasig"
 
 #: ../src/modules/vfs-menu.c:2308 ../src/modules/vfs-menu.c:2397
 #, c-format
 msgid "Cannot create menu item '%s'"
-msgstr "Kan inte skapa menyposten ”%s”"
+msgstr "Kan inte skapa meny-elementet \"%s\""
 
 #: ../src/modules/vfs-menu.c:2542
 msgid "Name of menu directory should not end with \".desktop\""
@@ -1525,7 +1523,7 @@ msgstr "Namnet på menykatalogen ska inte sluta med \".desktop\""
 
 #: ../src/modules/vfs-menu.c:2587
 msgid "Invalid operation with menu root"
-msgstr "Ogiltig åtgärd på menyns rot"
+msgstr "Ogiltig operation på menyrot"
 
 #: ../src/modules/vfs-menu.c:2676
 msgid "Invalid destination"
@@ -1534,7 +1532,7 @@ msgstr "Ogiltigt mål"
 #: ../src/modules/vfs-menu.c:2952
 #, c-format
 msgid "FmMenuVFileMonitor: folder '%s' not found in menu cache"
-msgstr "FmMenuVFileMonitor: katalogen ”%s” hittades inte i menycachen"
+msgstr "FmMenuVFileMonitor: katalogen \"%s\" kunde inte hittas i menu cache"
 
 #. FIXME: need name to be converted to UTF-8?
 #: ../src/modules/vfs-search.c:991
@@ -1555,7 +1553,7 @@ msgstr "<b>Ko_mmando:</b>"
 
 #: ../src/modules/gtk-fileprop-x-desktop.c:288
 msgid "Command to execute when the application icon is activated"
-msgstr "Kommando som körs när programikonen aktiveras"
+msgstr "Kommando att exekvera när applikationsikonen aktiveras"
 
 #: ../src/modules/gtk-fileprop-x-desktop.c:322
 msgid "<b>D_escription:</b>"
@@ -1563,7 +1561,7 @@ msgstr "<b>B_eskrivning:</b>"
 
 #: ../src/modules/gtk-fileprop-x-desktop.c:332
 msgid "Generic name of the application"
-msgstr "Allmänt namn på programmet"
+msgstr "Generellt namn på applikationen"
 
 #: ../src/modules/gtk-fileprop-x-desktop.c:340
 msgid "<b>_Working directory:</b>"
@@ -1571,7 +1569,7 @@ msgstr "<b>_Arbetskatalog:</b>"
 
 #: ../src/modules/gtk-fileprop-x-desktop.c:351
 msgid "The working directory to run the program in"
-msgstr "Arbetskatalog där programmet ska köras"
+msgstr "Arbetskatalogen som applikationen ska köra i"
 
 #: ../src/modules/gtk-fileprop-x-desktop.c:359
 msgid "<b>_Tooltip:</b>"
@@ -1579,7 +1577,7 @@ msgstr "<b>Verk_tygstips:</b>"
 
 #: ../src/modules/gtk-fileprop-x-desktop.c:369
 msgid "Tooltip to show on application"
-msgstr "Verktygstips som visas för programmet"
+msgstr "Verktygstips att visa på applikationen"
 
 #. TODO: handle "TryExec" field ?
 #. row 7: "StartupNotify" GtkCheckButton
@@ -1593,7 +1591,7 @@ msgstr "_Skrivbordselement"
 
 #: ../src/modules/gtk-menu-trash.c:74
 msgid "_Restore"
-msgstr "Åter_ställ"
+msgstr "_Återställ"
 
 #: ../src/modules/gtk-menu-trash.c:75
 msgid "Restore trashed files to original paths"
@@ -1601,7 +1599,7 @@ msgstr "Återställer filer från papperskorgen till sin ursprungliga plats"
 
 #: ../src/tools/lxshortcut.c:42
 msgid "source file name or desktop id"
-msgstr "källfilnamn eller skrivbords-ID"
+msgstr "källfil eller id för skrivbord"
 
 #: ../src/tools/lxshortcut.c:42
 msgid "SOURCE"
