@@ -1989,7 +1989,7 @@ static gboolean _matches_cond(FmFileInfoList *files, FmFileInfo *location,
                     pattern = g_pattern_spec_new(&tst[1]);
                     for (l = flist; match && l; l = l->next)
                     {
-                        s = (char *)fm_path_get_basename(fm_path_get_scheme_path(l->data));
+                        s = (char *)fm_path_get_basename(fm_path_get_scheme_path(fm_file_info_get_path(l->data)));
                         tst = strchr(s, ':');
                         if (tst == NULL || tst == s)
                             match = !g_pattern_match_string(pattern, "file");
@@ -2007,7 +2007,7 @@ static gboolean _matches_cond(FmFileInfoList *files, FmFileInfo *location,
                     pattern = g_pattern_spec_new(tst);
                     for (l = flist; !found && l != NULL; l = l->next)
                     {
-                        s = (char *)fm_path_get_basename(fm_path_get_scheme_path(l->data));
+                        s = (char *)fm_path_get_basename(fm_path_get_scheme_path(fm_file_info_get_path(l->data)));
                         tst = strchr(s, ':');
                         if (tst == NULL || tst == s)
                             found = !g_pattern_match_string(pattern, "file");
@@ -2018,7 +2018,7 @@ static gboolean _matches_cond(FmFileInfoList *files, FmFileInfo *location,
                             g_free(s);
                         }
                     }
-                    found = (flist != NULL && l == NULL); /* all match */
+                    found = (flist != NULL && !found); /* all match */
                     g_pattern_spec_free(pattern);
                 }
             }
